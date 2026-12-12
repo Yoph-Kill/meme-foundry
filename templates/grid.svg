@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+  <defs>
+    <pattern id="fine" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#2549D8" stroke-width="1.6" opacity=".28"/>
+    </pattern>
+    <pattern id="bold" width="200" height="200" patternUnits="userSpaceOnUse">
+      <path d="M200 0H0V200" fill="none" stroke="#2549D8" stroke-width="2.6" opacity=".5"/>
+    </pattern>
+    <pattern id="paperDots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="3.4" fill="#17130F" opacity=".14"/>
+    </pattern>
+  </defs>
+  <rect width="1080" height="1080" fill="#F3EBD9"/>
+  <rect width="1080" height="1080" fill="url(#fine)"/>
+  <rect width="1080" height="1080" fill="url(#bold)"/>
+
+  <line x1="150" y1="0" x2="150" y2="1080" stroke="#F2542D" stroke-width="4" opacity=".8"/>
+  <line x1="164" y1="0" x2="164" y2="1080" stroke="#F2542D" stroke-width="2" opacity=".5"/>
+
+  <ellipse cx="560" cy="520" rx="330" ry="300" fill="none" stroke="#2549D8" stroke-width="8" stroke-dasharray="18 14" stroke-linecap="round" transform="rotate(-6 560 520)"/>
+
+  <path d="M 527.3 287.3 L 606.0 433.5 L 771.2 417.0 L 656.5 537.0 L 723.2 689.0 L 573.6 617.0 L 449.7 727.5 L 471.9 563.0 L 328.6 479.2 L 491.9 449.5 Z" fill="#17130F" opacity=".9" transform="translate(18 20)"/>
+  <path d="M 527.3 287.3 L 606.0 433.5 L 771.2 417.0 L 656.5 537.0 L 723.2 689.0 L 573.6 617.0 L 449.7 727.5 L 471.9 563.0 L 328.6 479.2 L 491.9 449.5 Z" fill="#F2542D" stroke="#17130F" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M 527.3 287.3 L 606.0 433.5 L 771.2 417.0 L 656.5 537.0 L 723.2 689.0 L 573.6 617.0 L 449.7 727.5 L 471.9 563.0 L 328.6 479.2 L 491.9 449.5 Z" fill="url(#paperDots)" opacity=".9"/>
+
+  <path d="M120 858l16 33 36 5-26 26 6 37-32-18-32 18 6-37-26-26 36-5z" fill="#F7C948" stroke="#17130F" stroke-width="7" stroke-linejoin="round"/>
+  <circle cx="928" cy="190" r="20" fill="#F2542D" stroke="#17130F" stroke-width="7"/>
+  <circle cx="928" cy="190" r="7" fill="#F3EBD9"/>
+  <g fill="#17130F">
+    <circle cx="906" cy="820" r="6"/><circle cx="934" cy="820" r="6"/>
+    <circle cx="906" cy="848" r="6"/><circle cx="934" cy="848" r="6"/>
+  </g>
+  <line x1="120" y1="920" x2="960" y2="920" stroke="#17130F" stroke-width="5" stroke-dasharray="2 16" stroke-linecap="round"/>
+</svg>

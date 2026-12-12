@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+  <defs>
+    <pattern id="brainDots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="3" fill="#17130F" opacity=".22"/>
+    </pattern>
+    <clipPath id="brainClip">
+      <path d="M300 640C240 620 220 560 250 510C210 460 240 400 290 385C300 320 360 290 410 305C440 250 520 240 560 280C620 240 700 260 720 320C790 330 820 400 790 455C840 505 820 580 765 600C760 665 690 690 640 660C590 710 500 710 460 665C400 690 330 680 300 640Z"/>
+    </clipPath>
+  </defs>
+  <rect width="1080" height="1080" fill="#F3EBD9"/>
+
+  <circle cx="540" cy="500" r="360" fill="none" stroke="#2549D8" stroke-width="6" stroke-dasharray="2 22" stroke-linecap="round" opacity=".8"/>
+
+  <path d="M300 640C240 620 220 560 250 510C210 460 240 400 290 385C300 320 360 290 410 305C440 250 520 240 560 280C620 240 700 260 720 320C790 330 820 400 790 455C840 505 820 580 765 600C760 665 690 690 640 660C590 710 500 710 460 665C400 690 330 680 300 640Z" fill="#F27A5E" stroke="#17130F" stroke-width="14" stroke-linejoin="round"/>
+  <g clip-path="url(#brainClip)">
+    <rect x="200" y="230" width="680" height="500" fill="url(#brainDots)"/>
+  </g>
+  <path d="M300 640C240 620 220 560 250 510C210 460 240 400 290 385C300 320 360 290 410 305C440 250 520 240 560 280C620 240 700 260 720 320C790 330 820 400 790 455C840 505 820 580 765 600C760 665 690 690 640 660C590 710 500 710 460 665C400 690 330 680 300 640Z" fill="none" stroke="#17130F" stroke-width="14" stroke-linejoin="round"/>
+
+  <g fill="none" stroke="#17130F" stroke-width="8" stroke-linecap="round" opacity=".85">
+    <path d="M540 282c-8 60 10 90 0 132s-12 96 2 152"/>
+    <path d="M352 356c34 6 58 34 52 70-4 28-34 46-64 38"/>
+    <path d="M292 512c40-20 84-6 96 26 10 28-10 58-46 62"/>
+    <path d="M438 660c-18-32-2-68 32-76 26-6 50 10 58 36"/>
+    <path d="M686 336c36 4 62 36 50 70-10 28-44 42-72 28"/>
+    <path d="M772 512c-30 10-46 38-34 66 10 24 42 34 66 20"/>
+    <path d="M630 656c22-26 56-28 78-6 16 16 18 42 6 60"/>
+    <path d="M404 440c24-18 58-14 72 10M640 436c26-16 58-6 68 18M388 556c22 14 50 14 72-2M636 560c24 14 54 10 72-8"/>
+  </g>
+
+  <path d="M620 276L492 528h78l-84 216 196-278h-86l108-190z" fill="#F7C948" stroke="#17130F" stroke-width="11" stroke-linejoin="round"/>
+
+  <path d="M150 220l18 37 41 6-30 29 7 41-36-20-36 20 7-41-30-29 41-6z" fill="#2549D8" stroke="#17130F" stroke-width="7" stroke-linejoin="round"/>
+  <circle cx="922" cy="240" r="18" fill="#F2542D" stroke="#17130F" stroke-width="7"/>
+  <circle cx="900" cy="792" r="14" fill="#2549D8" stroke="#17130F" stroke-width="6"/>
+  <line x1="120" y1="880" x2="960" y2="880" stroke="#17130F" stroke-width="5" stroke-dasharray="2 16" stroke-linecap="round"/>
+</svg>

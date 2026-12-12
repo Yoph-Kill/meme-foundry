@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+  <defs>
+    <pattern id="checkers" width="96" height="96" patternUnits="userSpaceOnUse" patternTransform="rotate(12)">
+      <rect width="96" height="96" fill="#F3EBD9"/>
+      <rect width="48" height="48" fill="#17130F"/>
+      <rect x="48" y="48" width="48" height="48" fill="#17130F"/>
+    </pattern>
+    <clipPath id="disc"><circle cx="540" cy="505" r="352"/></clipPath>
+  </defs>
+  <rect width="1080" height="1080" fill="#F3EBD9"/>
+
+  <circle cx="540" cy="505" r="382" fill="none" stroke="#F2542D" stroke-width="26"/>
+  <g clip-path="url(#disc)">
+    <rect x="150" y="115" width="780" height="780" fill="url(#checkers)"/>
+    <circle cx="540" cy="505" r="352" fill="#2549D8" opacity=".07"/>
+  </g>
+  <circle cx="540" cy="505" r="352" fill="none" stroke="#17130F" stroke-width="14"/>
+
+  <circle cx="540" cy="505" r="88" fill="#F2542D" stroke="#17130F" stroke-width="12"/>
+  <circle cx="540" cy="505" r="36" fill="#F3EBD9" stroke="#17130F" stroke-width="9"/>
+
+  <path d="M152 196l22 45 49 7-36 35 9 49-44-24-44 24 9-49-36-35 49-7z" fill="#F7C948" stroke="#17130F" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M918 742l18 37 41 6-30 29 7 41-36-20-36 20 7-41-30-29 41-6z" fill="#F2542D" stroke="#17130F" stroke-width="8" stroke-linejoin="round"/>
+  <g fill="#17130F">
+    <circle cx="930" cy="205" r="7"/>
+    <circle cx="960" cy="205" r="7"/>
+    <circle cx="930" cy="235" r="7"/>
+    <circle cx="960" cy="235" r="7"/>
+    <circle cx="150" cy="800" r="7"/>
+    <circle cx="180" cy="800" r="7"/>
+    <circle cx="150" cy="830" r="7"/>
+    <circle cx="180" cy="830" r="7"/>
+  </g>
+  <line x1="130" y1="900" x2="950" y2="900" stroke="#17130F" stroke-width="5" stroke-dasharray="2 16" stroke-linecap="round"/>
+</svg>

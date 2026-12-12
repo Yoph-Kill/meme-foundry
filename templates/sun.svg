@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+  <defs>
+    <pattern id="sunDots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="3.4" fill="#17130F" opacity=".22"/>
+    </pattern>
+    <clipPath id="sunClip"><circle cx="540" cy="505" r="286"/></clipPath>
+  </defs>
+  <rect width="1080" height="1080" fill="#F3EBD9"/>
+
+  <g stroke="#17130F" stroke-width="12" stroke-linecap="round">
+    <g transform="translate(540 505)">
+      <line x1="0" y1="-330" x2="0" y2="-470"/>
+      <line x1="0" y1="330" x2="0" y2="470"/>
+      <line x1="-330" y1="0" x2="-470" y2="0"/>
+      <line x1="330" y1="0" x2="470" y2="0"/>
+      <line x1="-233" y1="-233" x2="-332" y2="-332"/>
+      <line x1="233" y1="233" x2="332" y2="332"/>
+      <line x1="233" y1="-233" x2="332" y2="-332"/>
+      <line x1="-233" y1="233" x2="-332" y2="332"/>
+      <line x1="-126" y1="-305" x2="-180" y2="-435"/>
+      <line x1="126" y1="305" x2="180" y2="435"/>
+      <line x1="126" y1="-305" x2="180" y2="-435"/>
+      <line x1="-126" y1="305" x2="-180" y2="435"/>
+      <line x1="-305" y1="-126" x2="-435" y2="-180"/>
+      <line x1="305" y1="126" x2="435" y2="180"/>
+      <line x1="305" y1="-126" x2="435" y2="-180"/>
+      <line x1="-305" y1="126" x2="-435" y2="180"/>
+    </g>
+  </g>
+  <g stroke="#F2542D" stroke-width="12" stroke-linecap="round">
+    <g transform="translate(540 505) rotate(11.25)">
+      <line x1="0" y1="-330" x2="0" y2="-470"/>
+      <line x1="0" y1="330" x2="0" y2="470"/>
+      <line x1="-330" y1="0" x2="-470" y2="0"/>
+      <line x1="330" y1="0" x2="470" y2="0"/>
+      <line x1="-233" y1="-233" x2="-332" y2="-332"/>
+      <line x1="233" y1="233" x2="332" y2="332"/>
+      <line x1="233" y1="-233" x2="332" y2="-332"/>
+      <line x1="-233" y1="233" x2="-332" y2="332"/>
+      <line x1="-126" y1="-305" x2="-180" y2="-435"/>
+      <line x1="126" y1="305" x2="180" y2="435"/>
+      <line x1="126" y1="-305" x2="180" y2="-435"/>
+      <line x1="-126" y1="305" x2="-180" y2="435"/>
+      <line x1="-305" y1="-126" x2="-435" y2="-180"/>
+      <line x1="305" y1="126" x2="435" y2="180"/>
+      <line x1="305" y1="-126" x2="435" y2="-180"/>
+      <line x1="-305" y1="126" x2="-435" y2="180"/>
+    </g>
+  </g>
+
+  <circle cx="540" cy="505" r="300" fill="#F2542D" stroke="#17130F" stroke-width="14"/>
+  <g clip-path="url(#sunClip)">
+    <rect x="240" y="205" width="600" height="600" fill="url(#sunDots)"/>
+  </g>
+  <circle cx="540" cy="505" r="300" fill="none" stroke="#17130F" stroke-width="14"/>
+  <circle cx="540" cy="505" r="248" fill="none" stroke="#17130F" stroke-width="5" opacity=".55"/>
+
+  <circle cx="144" cy="210" r="26" fill="#2549D8" stroke="#17130F" stroke-width="8"/>
+  <circle cx="930" cy="700" r="18" fill="#F7C948" stroke="#17130F" stroke-width="7"/>
+  <path d="M126 806l16 34 36 5-26 26 6 37-32-18-32 18 6-37-26-26 36-5z" fill="#2549D8" stroke="#17130F" stroke-width="7" stroke-linejoin="round" transform="translate(18 0) scale(.9)"/>
+  <path d="M928 168l13 27 29 4-21 21 5 29-26-14-26 14 5-29-21-21 29-4z" fill="#F7C948" stroke="#17130F" stroke-width="7" stroke-linejoin="round"/>
+  <line x1="120" y1="846" x2="960" y2="846" stroke="#17130F" stroke-width="6" stroke-dasharray="2 18" stroke-linecap="round"/>
+</svg>
