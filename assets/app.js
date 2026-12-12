@@ -386,15 +386,17 @@
     return null;
   }
 
+  function flushState() {
+    try {
+      localStorage.setItem(STORE_KEY, JSON.stringify(state));
+    } catch {
+      /* storage may be full or blocked */
+    }
+  }
+
   function persist() {
     clearTimeout(saveTimer);
-    saveTimer = setTimeout(() => {
-      try {
-        localStorage.setItem(STORE_KEY, JSON.stringify(state));
-      } catch {
-        /* storage may be full or blocked */
-      }
-    }, 250);
+    saveTimer = setTimeout(flushState, 250);
   }
 
   function toast(message) {
@@ -555,7 +557,9 @@
   }
 
   function useFile(file) {
-    if (!file || !file.type.startsWith("image/")) {
+    const looksLikeImage =
+      file && ((file.type && file.type.startsWith("image/")) || /\.(png|jpe?g|webp|gif|avif)$/i.test(file.name || ""));
+    if (!looksLikeImage) {
       toast("That file is not an image.");
       return;
     }
@@ -995,6 +999,8 @@
       const remove = event.target.closest("button[data-remove]");
       if (remove) removeFromWall(remove.dataset.remove);
     });
+
+    window.addEventListener("pagehide", flushState);
   }
 
   function preloadTemplates() {
